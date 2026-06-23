@@ -11,7 +11,7 @@
   "version": "0.0.1",
   "attributes": {
     "Category": "Dataset",
-    "Provider": "Dataloop",
+    "Provider": "DDOE",
     "Media Type": "Video",
     "Annotation Type": "Classification",
     "License": "CC BY 4.0"
@@ -47,7 +47,7 @@
               {
                 "type": "Dataset",
                 "name": "dataset",
-                "description": "Dataloop Dataset Entity"
+                "description": "DDOE Dataset Entity"
               },
               {
                 "type": "String",
@@ -58,7 +58,7 @@
             "output": [],
             "displayName": "upload_dataset",
             "displayIcon": "",
-            "description": "function to upload dataset to Dataloop"
+            "description": "function to upload dataset to DDOE"
           }
         ]
       }
