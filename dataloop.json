@@ -11,7 +11,7 @@
   "version": "0.0.1",
   "attributes": {
     "Category": "Dataset",
-    "Provider": "DDOE",
+    "Provider": "Dataloop",
     "Media Type": "Video",
     "Annotation Type": "Classification",
     "License": "CC BY 4.0"
