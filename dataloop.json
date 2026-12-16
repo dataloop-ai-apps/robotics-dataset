@@ -58,7 +58,7 @@
             "output": [],
             "displayName": "upload_dataset",
             "displayIcon": "",
-            "description": "function to upload dataset"
+            "description": "function to upload dataset to DDOE"
           }
         ]
       }
