@@ -47,7 +47,7 @@
               {
                 "type": "Dataset",
                 "name": "dataset",
-                "description": "DDOE Dataset Entity"
+                "description": "Dataset Entity"
               },
               {
                 "type": "String",
@@ -58,7 +58,7 @@
             "output": [],
             "displayName": "upload_dataset",
             "displayIcon": "",
-            "description": "function to upload dataset to DDOE"
+            "description": "function to upload dataset"
           }
         ]
       }
